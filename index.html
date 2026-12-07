@@ -1,215 +1,353 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Drew Place - Welcome</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AB Screening | Pool Cage Rescreening &amp; Screen Repair, SW Florida</title>
+<meta name="description" content="Torn screens? We fix that. AB Screening does pool cage rescreening, screen repairs and lanai enclosures across Southwest Florida. Call or text 941-298-5950 for a free estimate.">
+<meta name="theme-color" content="#0b0b0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AB Screening">
+<meta property="og:title" content="AB Screening | Torn screens? We fix that.">
+<meta property="og:description" content="Pool cage rescreening, screen repairs and lanai enclosures in Southwest Florida. Free estimates: call or text 941-298-5950.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/anton-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "AB Screening",
+  "telephone": "+1-941-298-5950",
+  "areaServed": { "@type": "Place", "name": "Southwest Florida" },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Screening services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pool Cage Rescreening" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Screen Repairs" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lanai Enclosures" } }
+    ]
+  }
+}
+</script>
+<style>
+@font-face{font-family:"Anton";src:url("assets/fonts/anton-latin-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+:root{
+  --bg:#0b0b0b;--bg-2:#141311;--line:#2a2720;
+  --gold:#d9a93f;--gold-hi:#f2cf72;--gold-lo:#b07f22;
+  --text:#ffffff;--muted:#cfc8b8;
+  --display:"Anton","Impact","Haettenschweiler","Arial Narrow Bold",sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --pad:20px;--max:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--text);font:400 17px/1.55 var(--body);padding-bottom:84px}
+img,svg{display:block;max-width:100%}
+.sprite{position:absolute}
+a[href^="tel:"]{white-space:nowrap}
+a{color:var(--gold-hi)}
+:focus-visible{outline:3px solid var(--gold-hi);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:#000;padding:10px 14px;font-weight:700;z-index:30}
+.skip:focus{left:8px}
 
-    <!-- Favicons & manifest -->
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="alternate icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="assets/icon-192.svg">
-    <link rel="manifest" href="site.webmanifest">
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(11,11,11,.94);border-bottom:1px solid var(--line);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.top img{height:50px;width:auto}
+.top .top-call{display:none}
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: #fff;
-        }
-        
-        /* Header layout: logo left, title center-left, nav right */
-        .site-header{
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 1rem 1.25rem;
-        }
-        .header-inner{
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-        }
-        .brand{
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-        .brand .logo-img{
-            width: 84px;
-            height: auto;
-            display: block;
-        }
-        .brand .site-title{
-            line-height: 1;
-        }
-        .brand h1{
-            font-size: 1.5rem;
-            margin-bottom: 0.2rem;
-            font-weight: 700;
-        }
-        .brand p{
-            font-size: 0.95rem;
-            opacity: 0.95;
-            margin: 0;
-        }
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 22px;border-radius:8px;font:700 17px/1 var(--body);text-decoration:none;cursor:pointer;border:0}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-gold{background:linear-gradient(180deg,var(--gold-hi),var(--gold) 55%,var(--gold-lo));color:#0b0b0b}
+.btn-gold:hover{filter:brightness(1.07)}
+.btn-ghost{background:transparent;color:var(--text);box-shadow:inset 0 0 0 2px var(--gold)}
+.btn-ghost:hover{background:rgba(217,169,63,.12)}
 
-        nav {
-            /* nav stays on the right for wide screens */
-        }
-        nav .nav-inner{
-            display: flex;
-            gap: 1rem;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            padding: 0.5rem 0.75rem;
-            font-weight: 600;
-            border-radius: 6px;
-            transition: background 0.18s ease, color 0.18s ease;
-        }
-        nav a:hover {
-            background: rgba(255,255,255,0.08);
-            color: #fff;
-        }
+/* hero */
+.hero{position:relative;overflow:hidden;padding:44px 0 52px;
+  background:
+    radial-gradient(120% 80% at 50% 0%,rgba(217,169,63,.14),transparent 60%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 7px),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 1px,transparent 1px 7px),
+    var(--bg)}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:60px;background:linear-gradient(transparent,var(--bg))}
+.frame{position:relative;z-index:1;padding:26px 16px}
+.hero-logo{display:none}
+.frame::before,.frame::after{content:"";position:absolute;width:38px;height:38px;border:2px solid var(--gold)}
+.frame::before{top:0;left:0;border-right:0;border-bottom:0}
+.frame::after{bottom:0;right:0;border-left:0;border-top:0}
+.kicker{display:inline-block;font:700 13px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:#0b0b0b;background:var(--gold);padding:8px 12px;border-radius:4px;margin-bottom:18px}
+h1{font:400 clamp(58px,17vw,132px)/.92 var(--display);text-transform:uppercase;letter-spacing:.005em}
+h1 span{display:block}
+h1 .g{color:var(--gold);background:linear-gradient(180deg,var(--gold-hi),var(--gold) 60%,var(--gold-lo));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.lede{margin:20px 0 26px;font-size:19px;color:var(--muted);max-width:34ch}
+.lede strong{color:var(--text)}
+.ctas{display:grid;gap:12px}
+.phone-big{display:block;margin-top:22px;font:400 40px/1 var(--display);color:var(--gold-hi);text-decoration:none;letter-spacing:.02em}
 
-        main {
-            max-width: 1000px;
-            margin: 2.5rem auto;
-            padding: 0 1.25rem;
-        }
-        
-        section {
-            margin-bottom: 2.5rem;
-        }
-        
-        h2 {
-            color: #667eea;
-            margin-bottom: 1rem;
-            font-size: 1.75rem;
-        }
-        
-        .features {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 1.5rem;
-            margin-top: 1.25rem;
-        }
-        
-        .feature-card {
-            background: #f4f4f4;
-            padding: 1.25rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-            transition: transform 0.25s ease, box-shadow 0.25s ease;
-        }
-        
-        .feature-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 22px rgba(0,0,0,0.12);
-        }
-        
-        .feature-card h3 {
-            color: #764ba2;
-            margin-bottom: 0.5rem;
-        }
-        
-        footer {
-            background-color: #333;
-            color: white;
-            text-align: center;
-            padding: 2rem;
-            margin-top: 2.5rem;
-        }
-        
-        footer p {
-            margin: 0.5rem 0;
-        }
+/* sections */
+section{padding:56px 0}
+h2{font:400 clamp(36px,9vw,60px)/1 var(--display);text-transform:uppercase;letter-spacing:.01em;margin-bottom:10px}
+h2 .g{color:var(--gold)}
+.sub{color:var(--muted);margin-bottom:28px;max-width:46ch}
 
-        /* Responsive rules for header and logo */
-        @media (max-width: 800px){
-            .brand .logo-img{ width: 64px }
-            .brand h1{ font-size: 1.25rem }
-        }
-        @media (max-width: 560px){
-            .header-inner{ flex-direction: column; align-items: stretch; gap: 0.5rem }
-            nav .nav-inner{ justify-content: center; flex-wrap: wrap }
-            .brand{ justify-content: center }
-        }
-    </style>
+.services{list-style:none;display:grid;gap:0;border-top:1px solid var(--line)}
+.services li{display:grid;grid-template-columns:52px 1fr;gap:4px 14px;padding:22px 0;border-bottom:1px solid var(--line)}
+.services .ico{grid-row:span 2;width:52px;height:52px;color:var(--gold)}
+.services h3{font:400 26px/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.services p{color:var(--muted)}
+
+.how{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{list-style:none;display:grid;gap:26px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:64px 1fr;gap:2px 16px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s);grid-row:span 2;font:400 64px/.9 var(--display);color:var(--gold)}
+.steps h3{font:700 20px/1.3 var(--body)}
+.steps p{color:var(--muted)}
+
+/* form */
+.est-card{background:var(--bg-2);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:10px;padding:22px 18px}
+.field{margin-bottom:16px}
+label{display:block;font-weight:700;margin-bottom:6px}
+label .opt{font-weight:400;color:var(--muted)}
+input,select,textarea{width:100%;min-height:52px;padding:12px 14px;border-radius:8px;border:1px solid #7d7564;background:#0b0b0b;color:var(--text);font:400 17px/1.4 var(--body)}
+textarea{min-height:110px;resize:vertical}
+select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:3px solid rgba(242,207,114,.45);outline-offset:1px}
+.form-actions{display:grid;gap:12px;margin-top:6px}
+.form-actions .btn{width:100%}
+.note{margin-top:14px;color:var(--muted);font-size:15px}
+.note a{font-weight:700}
+.status{margin-top:14px;padding:12px 14px;border-radius:8px;background:rgba(217,169,63,.12);border:1px solid var(--gold);display:none}
+.status.show{display:block}
+.err{color:#ffb4a6;font-size:15px;margin-top:6px;display:none}
+.invalid .err{display:block}
+.invalid input,.invalid select{border-color:#ff8a75}
+
+/* area */
+.area{text-align:center;padding:60px 0;background:
+  radial-gradient(60% 100% at 50% 100%,rgba(217,169,63,.16),transparent 70%)}
+.area .pin{width:44px;height:44px;margin:0 auto 12px;color:var(--gold)}
+.area p{color:var(--muted);max-width:40ch;margin:0 auto 22px}
+
+footer{border-top:1px solid var(--line);padding:36px 0 28px;color:var(--muted);font-size:15px}
+footer img{width:180px;height:auto;margin-bottom:16px}
+footer .f-phone{font:400 30px/1 var(--display);color:var(--gold-hi);text-decoration:none;letter-spacing:.02em}
+footer ul{list-style:none;margin:16px 0}
+footer small{display:block;margin-top:16px;font-size:13px}
+
+/* sticky call bar (phones) */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:25;display:grid;grid-template-columns:2fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,11,11,.96);border-top:1px solid var(--line)}
+.callbar .btn{min-height:56px;padding:0 12px}
+
+@media (min-width:760px){
+  :root{--pad:32px}
+  body{padding-bottom:0}
+  .callbar{display:none}
+  .top .wrap{height:76px}
+  .top img{height:56px}
+  .top .top-call{display:inline-flex;min-height:46px}
+  .hero{padding:80px 0 96px}
+  .frame{padding:44px 40px}
+  .ctas{grid-auto-flow:column;justify-content:start}
+  .lede{max-width:44ch}
+  section{padding:88px 0}
+  @media (min-width:1000px){.frame{display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:center}.hero-logo{display:block;width:300px;height:auto}h1{font-size:min(8.4vw,112px)}}
+  .services{grid-template-columns:repeat(3,1fr);gap:0 32px;border-top:0}
+  .services li{grid-template-columns:1fr;border-top:2px solid var(--gold);border-bottom:0;padding-top:24px}
+  .services .ico{grid-row:auto;margin-bottom:10px}
+  .steps{grid-template-columns:repeat(3,1fr);gap:32px}
+  .est{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start}
+  .est-card{padding:32px}
+  .form-actions{grid-template-columns:1fr auto;align-items:center}
+  .form-actions .btn{width:auto}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  footer .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+}
+</style>
 </head>
 <body>
-    <header class="site-header">
-        <div class="header-inner">
-            <div class="brand">
-                <!-- keep using existing assets/logo.svg -->
-                <img src="assets/logo.svg" alt="Drew Place logo" class="logo-img">
-                <div class="site-title">
-                    <h1>Drew Place</h1>
-                    <p>Your Creative Space Awaits</p>
-                </div>
-            </div>
+<a class="skip" href="#main">Skip to content</a>
 
-            <nav aria-label="Main navigation">
-                <div class="nav-inner">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#services">Services</a>
-                    <a href="#contact">Contact</a>
-                </div>
-            </nav>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2zm3 6v2h2V9zm4 0v2h2V9zm4 0v2h2V9z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#top" aria-label="AB Screening, back to top"><img src="assets/logo.svg" alt="AB Screening" width="88" height="46"></a>
+    <a class="btn btn-gold top-call" href="tel:+19412985950"><svg aria-hidden="true"><use href="#i-phone"/></svg>941-298-5950</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="frame">
+        <div>
+        <p class="kicker">Free estimates</p>
+        <h1 id="hero-h"><span>Torn screens?</span><span class="g">We fix that.</span></h1>
+        <p class="lede"><strong>Pool cage rescreening, screen repairs and lanai enclosures.</strong> Serving Southwest Florida.</p>
+        <div class="ctas">
+          <a class="btn btn-gold" href="tel:+19412985950"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 941-298-5950</a>
+          <a class="btn btn-ghost" href="#estimate">Get a free estimate</a>
         </div>
-    </header>
-    
-    <main>
-        <section id="home">
-            <h2>Welcome</h2>
-            <p>Welcome to Drew Place - a vibrant platform dedicated to creativity and innovation. Whether you're looking to showcase your work, collaborate with others, or explore new ideas, you've found the right place.</p>
-        </section>
-        
-        <section id="about">
-            <h2>About Drew Place</h2>
-            <p>Drew Place is built on the foundation of creativity, collaboration, and excellence. We believe in fostering an environment where ideas can flourish and talents can shine.</p>
-        </section>
-        
-        <section id="services">
-            <h2>Featured Services</h2>
-            <div class="features">
-                <div class="feature-card">
-                    <h3>🚀 Innovation</h3>
-                    <p>Cutting-edge solutions for modern challenges.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>🤝 Collaboration</h3>
-                    <p>Work together with talented individuals worldwide.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>⭐ Excellence</h3>
-                    <p>Committed to delivering the highest quality standards.</p>
-                </div>
+        </div>
+        <img class="hero-logo" src="assets/logo.svg" alt="" width="300" height="157">
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <h2 id="svc-h">What we <span class="g">fix</span></h2>
+      <p class="sub">Screens for pool cages and lanais, from one torn panel to a whole enclosure.</p>
+      <ul class="services">
+        <li>
+          <svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 46V22L26 6l22 16v24z"/><path d="M4 30h44M4 38h44M15 14v32M26 6v40M37 14v32"/></g></svg>
+          <h3>Pool Cage Rescreening</h3>
+          <p>Torn, faded or blown-out screen on your pool cage, replaced with new screen.</p>
+        </li>
+        <li>
+          <svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5"><rect x="6" y="6" width="40" height="40"/><path d="M6 16h40M6 26h12M34 26h12M6 36h40M16 6v40M36 6v40"/><path d="M18 20l5 6-3 5 6 6" stroke-width="3"/></g></svg>
+          <h3>Screen Repairs</h3>
+          <p>Rips, holes and loose panels on pool cages and lanais, fixed.</p>
+        </li>
+        <li>
+          <svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 18L26 6l23 12"/><path d="M8 18v28h36V18M8 46h36"/><path d="M20 46V30h12v16M8 30h12M32 30h12"/></g></svg>
+          <h3>Lanai Enclosures</h3>
+          <p>Screen enclosures for your lanai, so you can sit outside without the bugs.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="how" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 id="how-h">How it <span class="g">works</span></h2>
+      <p class="sub">Three steps, and the first one is free.</p>
+      <ol class="steps">
+        <li><h3>Call or text</h3><p>Reach us at <a href="tel:+19412985950">941-298-5950</a> or send the form below. A photo of the damage helps.</p></li>
+        <li><h3>Free estimate</h3><p>We look at the job and tell you what it needs. No cost to find out.</p></li>
+        <li><h3>Repair</h3><p>We fix the screens and you get your pool and lanai back.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="estimate" aria-labelledby="est-h">
+    <div class="wrap est">
+      <div>
+        <h2 id="est-h">Free <span class="g">estimate</span></h2>
+        <p class="sub">Fill this in and tap <strong>Send by text</strong>. Your phone opens a text to 941-298-5950 with your details already written. You just hit send.</p>
+      </div>
+      <div class="est-card">
+        <form id="est-form" novalidate>
+          <div class="two">
+            <div class="field">
+              <label for="f-name">Your name</label>
+              <input id="f-name" type="text" name="name" autocomplete="name" required aria-describedby="e-name">
+              <p class="err" id="e-name">Please add your name.</p>
             </div>
-        </section>
-        
-        <section id="contact">
-            <h2>Get In Touch</h2>
-            <p>Ready to start your journey with Drew Place? We'd love to hear from you!</p>
-            <p>Email: hello@drewplace.com | Phone: +1 (555) 123-4567</p>
-        </section>
-    </main>
-    
-    <footer>
-        <p>&copy; 2026 Drew Place. All rights reserved.</p>
-        <p>Built with ❤️ by the Drew Place Team</p>
-    </footer>
+            <div class="field">
+              <label for="f-city">Address or city</label>
+              <input id="f-city" type="text" name="city" autocomplete="address-line1" required aria-describedby="e-city">
+              <p class="err" id="e-city">Please add your address or city.</p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-service">Service</label>
+            <select id="f-service" name="service" required aria-describedby="e-service">
+              <option value="">Choose one</option>
+              <option>Pool Cage Rescreening</option>
+              <option>Screen Repairs</option>
+              <option>Lanai Enclosures</option>
+              <option>Not sure</option>
+            </select>
+            <p class="err" id="e-service">Please choose a service.</p>
+          </div>
+          <div class="field">
+            <label for="f-details">Details <span class="opt">(optional)</span></label>
+            <textarea id="f-details" name="details" placeholder="e.g. two torn panels on the pool cage"></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-gold" type="submit"><svg aria-hidden="true"><use href="#i-text"/></svg>Send by text</button>
+            <a class="btn btn-ghost" href="tel:+19412985950">or call 941-298-5950</a>
+          </div>
+          <p class="status" id="est-status" role="status" aria-live="polite"></p>
+          <p class="note">Texting not working on this device? Call or text <a href="tel:+19412985950">941-298-5950</a> directly.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="area" id="area" aria-labelledby="area-h">
+    <div class="wrap">
+      <svg class="pin" aria-hidden="true"><use href="#i-pin"/></svg>
+      <h2 id="area-h">Serving <span class="g">Southwest Florida</span></h2>
+      <p>Not sure if we come to you? Call or text and ask.</p>
+      <a class="btn btn-gold" href="tel:+19412985950"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 941-298-5950</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="assets/logo.svg" alt="AB Screening" width="180" height="94" loading="lazy">
+      <a class="f-phone" href="tel:+19412985950">941-298-5950</a>
+      <ul>
+        <li>Pool Cage Rescreening</li>
+        <li>Screen Repairs</li>
+        <li>Lanai Enclosures</li>
+      </ul>
+    </div>
+    <div>
+      <p>Free estimates. Serving Southwest Florida.</p>
+      <small>&copy; 2026 AB Screening</small>
+    </div>
+  </div>
+</footer>
+
+<nav class="callbar" aria-label="Contact AB Screening">
+  <a class="btn btn-gold" href="tel:+19412985950"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call now</a>
+  <a class="btn btn-ghost" href="sms:+19412985950"><svg aria-hidden="true"><use href="#i-text"/></svg>Text</a>
+</nav>
+
+<script>
+(function(){
+  var form=document.getElementById('est-form');
+  var status=document.getElementById('est-status');
+  if(!form)return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=true,first=null;
+    ['name','city','service'].forEach(function(n){
+      var el=form.elements[n],box=el.closest('.field'),bad=!el.value.trim();
+      box.classList.toggle('invalid',bad);el.setAttribute('aria-invalid',bad?'true':'false');
+      if(bad){ok=false;first=first||el;}
+    });
+    if(!ok){first.focus();return;}
+    var v=function(n){return form.elements[n].value.trim();};
+    var msg='Hi AB Screening, I would like a free estimate.\n'+
+      'Name: '+v('name')+'\n'+
+      'Address/City: '+v('city')+'\n'+
+      'Service: '+v('service')+
+      (v('details')?'\nDetails: '+v('details'):'');
+    var href='sms:+19412985950?&body='+encodeURIComponent(msg);
+    status.innerHTML='Opening your text app. If nothing opened, <a href="'+href+'">tap here</a> or call <a href="tel:+19412985950">941-298-5950</a>.';
+    status.classList.add('show');
+    window.location.href=href;
+  });
+})();
+</script>
 </body>
 </html>
